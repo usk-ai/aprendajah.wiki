@@ -1,0 +1,21 @@
+Welcome to the aprendajah wiki!
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>📘 DevFlowTechLik — Wiki do Projeto</h1><h2>🧭 Visão Geral</h2><p>O <strong>DevFlowTechLik</strong> é um caderno de atividades digital focado em tecnologia, começando com um <strong>dicionário de jargões tecnológicos</strong> para facilitar o aprendizado contínuo.</p><p>Objetivo:</p><ul><li><p>Tornar conceitos técnicos acessíveis</p></li><li><p>Servir como base educacional</p></li><li><p>Evoluir para uma plataforma completa de aprendizado</p></li></ul><hr><h2>🏗️ Stack Tecnológica</h2><h3>Frontend</h3><ul><li><p>React.js ou Vue.js (com Vite)</p></li></ul><h3>Estilização</h3><ul><li><p>Tailwind CSS</p></li></ul><h3>Offline / PWA</h3><ul><li><p>Service Workers</p></li><li><p>Workbox</p></li></ul><h3>IDE Recomendada</h3><ul><li><p>VS Code</p></li></ul><hr><h2>📁 Estrutura do Projeto (Frontend)</h2><pre><code>src/
+├── assets/            # Imagens e recursos estáticos
+├── components/        # Componentes reutilizáveis
+├── pages/             # Páginas da aplicação
+├── services/          # Lógica de consumo de API ou dados
+├── hooks/             # Hooks personalizados (React)
+├── utils/             # Funções auxiliares
+├── styles/            # Estilos globais
+└── main.jsx           # Ponto de entrada da aplicação
+</code></pre><hr><h2>🧠 Conceito Inicial: Dicionário Tech</h2><p>O primeiro módulo do sistema será um:</p><h3>📖 Dicionário de Jargões Tecnológicos</h3><p>Funcionalidades:</p><ul><li><p>Listagem de termos</p></li><li><p>Busca por palavra-chave</p></li><li><p>Explicações simples</p></li><li><p>Exemplos práticos</p></li><li><p>Favoritar termos</p></li></ul><p>Exemplo:</p>
+Termo | Definição
+-- | --
+API | Interface que permite comunicação entre sistemas
+Deploy | Publicar aplicação em produção
+
+<hr><h2>⚙️ Funcionalidades Planejadas</h2><h3>Fase 1 (Atual)</h3><ul class="contains-task-list"><li class="task-list-item"><p><input type="checkbox" disabled=""> Estrutura base do projeto</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Página inicial</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Dicionário de termos</p></li></ul><h3>Fase 2</h3><ul class="contains-task-list"><li class="task-list-item"><p><input type="checkbox" disabled=""> Sistema de busca</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Favoritos</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Offline (PWA)</p></li></ul><h3>Fase 3</h3><ul class="contains-task-list"><li class="task-list-item"><p><input type="checkbox" disabled=""> Login de usuário</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Progresso de aprendizado</p></li><li class="task-list-item"><p><input type="checkbox" disabled=""> Conteúdos interativos</p></li></ul><hr><h2>📡 Offline (PWA)</h2><p>O projeto utilizará:</p><ul><li><p>Service Workers</p></li><li><p>Workbox</p></li></ul><p>Objetivo:</p><ul><li><p>Funcionar sem internet</p></li><li><p>Cache de páginas e dados</p></li><li><p>Melhor performance</p></li></ul><hr><h2>🎨 Padrão de UI</h2><ul><li><p>Design simples e limpo</p></li><li><p>Mobile-first</p></li><li><p>Uso intensivo de Tailwind</p></li></ul><hr><h2>🔄 Fluxo de Desenvolvimento</h2><ol><li><p>Criar funcionalidade</p></li><li><p>Testar localmente</p></li><li><p>Commit</p></li><li><p>Push para repositório</p></li></ol><hr><h2>📌 Boas Práticas</h2><ul><li><p>Componentização</p></li><li><p>Código limpo</p></li><li><p>Separação de responsabilidades</p></li><li><p>Versionamento com Git</p></li></ul><hr><h2>🚀 Próximos Passos</h2><ul><li><p>Implementar layout inicial</p></li><li><p>Criar lista de termos</p></li><li><p>Construir componente de busca</p></li></ul><hr><h2>💡 Observações</h2><p>Este projeto pode evoluir para:</p><ul><li><p>Plataforma educacional</p></li><li><p>Produto digital</p></li><li><p>SaaS de aprendizado</p></li></ul><hr><blockquote><p>Este documento será atualizado conforme o projeto evolui.</p></blockquote></body></html><!--EndFragment-->
+</body>
+</html>``
